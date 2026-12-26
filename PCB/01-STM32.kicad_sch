@@ -2216,13 +2216,13 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 62.23) (xy 132.08 62.23)
+			(xy 129.54 36.83) (xy 135.89 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f5e8a0e-d76a-42b6-bd0e-045cebad9fc4")
+		(uuid "14a422fb-27e2-4c2b-b124-9240e06233b2")
 	)
 	(wire
 		(pts
@@ -2306,6 +2306,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 36.83) (xy 129.54 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f5efafa-57a6-48fd-8e94-c2d08a07f24d")
+	)
+	(wire
+		(pts
 			(xy 102.87 129.54) (xy 105.41 129.54)
 		)
 		(stroke
@@ -2323,6 +2333,16 @@
 			(type default)
 		)
 		(uuid "6087bd47-1680-4bf9-8895-b0a21e4814da")
+	)
+	(wire
+		(pts
+			(xy 127 33.02) (xy 127 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f7ac6ae-5697-4e2c-b8e9-db49d3b1095f")
 	)
 	(wire
 		(pts
@@ -2353,6 +2373,36 @@
 			(type default)
 		)
 		(uuid "971513cd-95bc-42d4-a2c0-2848a2856953")
+	)
+	(wire
+		(pts
+			(xy 134.62 48.26) (xy 120.65 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98abc9dd-edd9-437c-b8f5-4dd797a28cb5")
+	)
+	(wire
+		(pts
+			(xy 129.54 43.18) (xy 120.65 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a65744d-998c-47bc-85c3-edc9bb725316")
+	)
+	(wire
+		(pts
+			(xy 134.62 49.53) (xy 134.62 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c83e9d3-4a72-4a1b-99c1-8507c52247f7")
 	)
 	(wire
 		(pts
@@ -2403,6 +2453,26 @@
 			(type default)
 		)
 		(uuid "b49245a5-5b54-440f-a359-af3ec9566cb1")
+	)
+	(wire
+		(pts
+			(xy 120.65 45.72) (xy 135.89 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bad6839f-4b18-4e45-ba92-a790bf18f208")
+	)
+	(wire
+		(pts
+			(xy 134.62 49.53) (xy 135.89 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbc574aa-6dc7-4a4a-9d74-9af558657995")
 	)
 	(wire
 		(pts
@@ -2463,6 +2533,16 @@
 			(type default)
 		)
 		(uuid "caae6845-a70a-4664-ad63-456c4c93297d")
+	)
+	(wire
+		(pts
+			(xy 134.62 33.02) (xy 127 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd04e378-8b8a-4c0b-9f5a-f13909bf1366")
 	)
 	(wire
 		(pts
@@ -2546,6 +2626,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 40.64) (xy 127 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed2b85f-e1c1-4ade-bdfb-3bb3f59ff6fc")
+	)
+	(wire
+		(pts
 			(xy 21.59 20.32) (xy 33.02 20.32)
 		)
 		(stroke
@@ -2573,6 +2663,54 @@
 			(type default)
 		)
 		(uuid "febab84b-463d-4d91-b8bd-e0865c5e3041")
+	)
+	(global_label "M1_ENC_A"
+		(shape input)
+		(at 135.89 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00f4f061-f2d7-4e8f-b484-d5d24ac6ea24")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.3094 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "M1_ENC_B"
+		(shape input)
+		(at 134.62 33.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1719e8b0-2064-4e25-b62a-83fee5b4b84c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 147.2208 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "IMU_Accel_INT"
 		(shape input)
@@ -2742,6 +2880,30 @@
 			)
 		)
 	)
+	(global_label "M2_ENC_B"
+		(shape input)
+		(at 135.89 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3c0fa29-e167-4b66-9d1b-392fad5b2b60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.4908 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "IMU_MISO"
 		(shape input)
 		(at 138.43 119.38 0)
@@ -2811,6 +2973,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "M2_ENC_A"
+		(shape input)
+		(at 135.89 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1c88ccc-2388-48e4-b355-4d142dec3458")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.3094 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
