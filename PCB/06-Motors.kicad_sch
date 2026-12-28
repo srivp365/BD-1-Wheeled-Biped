@@ -1186,10 +1186,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1d3a2335-af4e-4039-af64-29f0acc4b501")
 		(property "Reference" "J2"
-			(at 120.65 78.74 0)
+			(at 120.65 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1199,7 +1198,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06"
-			(at 120.65 81.28 0)
+			(at 120.65 102.362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1590,10 +1589,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ac0a2750-310c-4fed-8b82-6f6975076b13")
 		(property "Reference" "J3"
-			(at 227.33 92.7099 0)
+			(at 223.52 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1604,7 +1602,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 227.33 95.2499 0)
+			(at 220.98 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1756,10 +1754,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d214d44a-e7bc-4b58-8bfe-df9b3f62dc03")
 		(property "Reference" "J4"
-			(at 63.5 91.4399 0)
+			(at 59.69 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1770,7 +1767,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 63.5 93.9799 0)
+			(at 58.42 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
