@@ -1,0 +1,390 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "766a5c1f-cc6f-4085-9594-76ea8257c8c5")
+	(paper "A4")
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 166.37 24.13) (xy 166.37 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26771908-35cf-4c63-9055-1eb056f27faa")
+	)
+	(polyline
+		(pts
+			(xy 95.25 44.45) (xy 95.25 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "323c18a4-af83-44e2-8a8f-6f68b9563df0")
+	)
+	(polyline
+		(pts
+			(xy 96.52 44.45) (xy 95.25 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434d55fe-708e-4fd8-af89-6f9a31e28a23")
+	)
+	(polyline
+		(pts
+			(xy 107.95 24.13) (xy 107.95 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62734dfc-94c0-43d3-8471-d6339418ab25")
+	)
+	(polyline
+		(pts
+			(xy 68.58 43.18) (xy 68.58 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba177c1-fe8f-43ac-b6b1-d4f394c1b622")
+	)
+	(polyline
+		(pts
+			(xy 96.52 43.18) (xy 68.58 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79a875ef-0d70-459a-86d9-0d7a0558660d")
+	)
+	(polyline
+		(pts
+			(xy 120.65 44.45) (xy 128.27 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93fcb77f-66b6-4685-976d-9032eff3c18d")
+	)
+	(polyline
+		(pts
+			(xy 148.59 24.13) (xy 166.37 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac782c51-013e-4e4f-abd8-e1393f4b70c6")
+	)
+	(polyline
+		(pts
+			(xy 127 24.13) (xy 107.95 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b03dbbbd-f094-4f55-92a1-a1f259e2d033")
+	)
+	(polyline
+		(pts
+			(xy 128.27 44.45) (xy 128.27 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceb35253-40ea-4659-acb6-bc1f4dd3267d")
+	)
+	(sheet
+		(at 115.57 58.42)
+		(size 24.13 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "472c4d1d-3ee5-4797-8adb-217d94440bf6")
+		(property "Sheetname" "Motors"
+			(at 115.57 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06-Motors.kicad_sch"
+			(at 115.57 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 58.42)
+		(size 21.59 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d7870fe-9dcb-4301-95eb-83391b4dd862")
+		(property "Sheetname" "IMU"
+			(at 58.42 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04-IMU.kicad_sch"
+			(at 58.42 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 22.86)
+		(size 21.59 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "70623d2b-7579-4065-87c3-6dc6890ce316")
+		(property "Sheetname" "Power"
+			(at 127 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02-Power.kicad_sch"
+			(at 127 27.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 41.91)
+		(size 24.13 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e41649d-0e0c-4dbc-ba47-06a980455cde")
+		(property "Sheetname" "ESP32"
+			(at 153.67 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03-ESP32.kicad_sch"
+			(at 153.67 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 41.91)
+		(size 24.13 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "df12cad4-3295-4483-b0a8-2392c85bd7ad")
+		(property "Sheetname" "STM32"
+			(at 96.52 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01-STM32.kicad_sch"
+			(at 96.52 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 58.42)
+		(size 25.4 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ede55d6b-fc65-44e3-8a7d-357d738c8b9b")
+		(property "Sheetname" "Scanner"
+			(at 85.09 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05-Scanner.kicad_sch"
+			(at 85.09 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB"
+				(path "/766a5c1f-cc6f-4085-9594-76ea8257c8c5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
